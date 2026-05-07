@@ -1,0 +1,13 @@
+name: craus-portland-telemac
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - geopandas
+  - rasterio
+  - shapely
+  - pyproj
+  - fiona
+  - pip

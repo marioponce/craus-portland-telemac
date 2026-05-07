@@ -1,0 +1,31 @@
+/---------------------------------------------------------------------/
+/ p2meast88 TELEMAC-2D NOAA 20240110c4 NAVD88 event from spinup.
+/---------------------------------------------------------------------/
+TITLE = 'p2wet_d30 20240110c4 event'
+
+GEOMETRY FILE = 'generated/geo_p2meast88.slf'
+BOUNDARY CONDITIONS FILE = 'generated/geo_p2meast88_c4.cli'
+PREVIOUS COMPUTATION FILE = 'r2d_p2wet_d30_sp_20240110c4.slf'
+PREVIOUS COMPUTATION FILE FORMAT = 'SERAFIN'
+INITIAL TIME SET TO ZERO = YES
+LIQUID BOUNDARIES FILE = 'p2wet_d30_ev_20240110c4.lqd'
+RESULTS FILE = 'r2d_p2wet_d30_noaa_20240110c4_sp.slf'
+
+TIME STEP = 5.
+NUMBER OF TIME STEPS = 17280
+
+VARIABLES FOR GRAPHIC PRINTOUTS = 'U,V,S,B,H'
+GRAPHIC PRINTOUT PERIOD = 60
+LISTING PRINTOUT PERIOD = 120
+
+LAW OF BOTTOM FRICTION = 4
+FRICTION COEFFICIENT = 0.030000
+
+PRESCRIBED ELEVATIONS = 0.747752 ; 0.747752
+
+MASS-BALANCE = YES
+TREATMENT OF NEGATIVE DEPTHS = 1
+
+/ Notes:
+/ - Datum: NAVD88.
+/ - Boundary file is NOAA Portland 8418150, MLLW converted to NAVD88.
